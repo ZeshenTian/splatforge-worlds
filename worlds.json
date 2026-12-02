@@ -14,6 +14,48 @@
         "z": -4.668004981217092
       },
       "updatedAt": "2026-12-02T03:52:15.210Z"
+    },
+    "sunlit-classroom": {
+      "slug": "sunlit-classroom",
+      "titleZh": "日光教室",
+      "titleEn": "Sunlit Classroom",
+      "url": "https://zeshentian.github.io/splatforge-worlds/sunlit-classroom.world.zip",
+      "poster": "https://zeshentian.github.io/splatforge-worlds/sunlit-classroom.jpg",
+      "bytes": 29185160,
+      "spawn": {
+        "x": 0.12,
+        "y": -0.0033,
+        "z": 0.4
+      },
+      "updatedAt": "2026-12-02T07:25:39.178Z"
+    },
+    "european-study": {
+      "slug": "european-study",
+      "titleZh": "欧式旧书房",
+      "titleEn": "European Study",
+      "url": "https://zeshentian.github.io/splatforge-worlds/european-study.world.zip",
+      "poster": "https://zeshentian.github.io/splatforge-worlds/european-study.jpg",
+      "bytes": 29206641,
+      "spawn": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "updatedAt": "2026-12-02T07:25:49.047Z"
+    },
+    "san-francisco-hillside": {
+      "slug": "san-francisco-hillside",
+      "titleZh": "旧金山坡街",
+      "titleEn": "San Francisco Hillside",
+      "url": "https://zeshentian.github.io/splatforge-worlds/san-francisco-hillside.world.zip",
+      "poster": "https://zeshentian.github.io/splatforge-worlds/san-francisco-hillside.jpg",
+      "bytes": 29121742,
+      "spawn": {
+        "x": -0.8,
+        "y": 0.1419,
+        "z": -2.5
+      },
+      "updatedAt": "2026-12-02T07:26:02.098Z"
     }
   }
 }
