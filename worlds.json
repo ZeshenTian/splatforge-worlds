@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "worlds": {
+    "tea-courtyard": {
+      "slug": "tea-courtyard",
+      "titleZh": "古风茶院",
+      "titleEn": "Tea Courtyard",
+      "url": "https://zeshentian.github.io/splatforge-worlds/tea-courtyard.world.zip",
+      "poster": "https://zeshentian.github.io/splatforge-worlds/tea-courtyard.jpg",
+      "bytes": 29741665,
+      "spawn": {
+        "x": 2.3077032944753566,
+        "y": -0.041,
+        "z": -4.668004981217092
+      },
+      "updatedAt": "2026-12-02T03:49:39.958Z"
+    }
+  }
+}
