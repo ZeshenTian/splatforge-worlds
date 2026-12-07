@@ -84,20 +84,6 @@
         "z": -0.9
       },
       "updatedAt": "2026-12-07T03:57:00.150Z"
-    },
-    "winter-heating-room": {
-      "slug": "winter-heating-room",
-      "titleZh": "入冬暖气小房间",
-      "titleEn": "Winter Heating Room",
-      "url": "https://zeshentian.github.io/splatforge-worlds/winter-heating-room.world.zip",
-      "poster": "https://zeshentian.github.io/splatforge-worlds/winter-heating-room.jpg",
-      "bytes": 26243595,
-      "spawn": {
-        "x": 0.2,
-        "y": -0.0569,
-        "z": -0.45
-      },
-      "updatedAt": "2026-12-07T09:41:56.996Z"
     }
   }
 }
