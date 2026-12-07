@@ -84,6 +84,20 @@
         "z": -0.9
       },
       "updatedAt": "2026-12-07T03:57:00.150Z"
+    },
+    "grandma-courtyard": {
+      "slug": "grandma-courtyard",
+      "titleZh": "外婆家青瓦小院",
+      "titleEn": "Grandma's Courtyard",
+      "url": "https://zeshentian.github.io/splatforge-worlds/grandma-courtyard.world.zip",
+      "poster": "https://zeshentian.github.io/splatforge-worlds/grandma-courtyard.jpg",
+      "bytes": 32756500,
+      "spawn": {
+        "x": -0.58,
+        "y": 0.0617,
+        "z": 0.6
+      },
+      "updatedAt": "2026-12-07T15:30:56.609Z"
     }
   }
 }
