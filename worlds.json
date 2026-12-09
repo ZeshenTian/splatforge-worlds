@@ -112,6 +112,20 @@
         "z": -0.575694498954684
       },
       "updatedAt": "2026-12-09T12:35:41.980Z"
+    },
+    "case1-balcony-living-room-20261209": {
+      "slug": "case1-balcony-living-room-20261209",
+      "titleZh": "阳台边的客厅",
+      "titleEn": "The Balcony Living Room",
+      "url": "https://zeshentian.github.io/splatforge-worlds/case1-balcony-living-room-20261209.world.zip",
+      "poster": "https://zeshentian.github.io/splatforge-worlds/case1-balcony-living-room-20261209.jpg",
+      "bytes": 31206925,
+      "spawn": {
+        "x": 0.684377794265748,
+        "y": 0.0018168210983275923,
+        "z": 1.1000000000000008
+      },
+      "updatedAt": "2026-12-09T12:41:30.626Z"
     }
   }
 }
