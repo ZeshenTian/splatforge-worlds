@@ -98,6 +98,20 @@
         "z": 0.6
       },
       "updatedAt": "2026-12-07T15:30:56.609Z"
+    },
+    "case2": {
+      "slug": "case2",
+      "titleZh": "老屋里的木架床",
+      "titleEn": "The Wooden Bed in the Old Room",
+      "url": "https://zeshentian.github.io/splatforge-worlds/case2.world.zip",
+      "poster": "https://zeshentian.github.io/splatforge-worlds/case2.jpg",
+      "bytes": 31889359,
+      "spawn": {
+        "x": -0.4784344782806817,
+        "y": -0.004433257226485354,
+        "z": -0.575694498954684
+      },
+      "updatedAt": "2026-12-09T12:35:41.980Z"
     }
   }
 }
